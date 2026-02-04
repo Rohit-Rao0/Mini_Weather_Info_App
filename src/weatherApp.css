@@ -1,0 +1,27 @@
+.weather-wrapper {
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+  min-height: 100vh;
+}
+
+.weather-card {
+  background: white;
+  width: 400px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+}
+
+.title {
+  font-weight: bold;
+  color: #333;
+}
+
+.city-name {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.info-box {
+  background: #f1f5ff;
+  padding: 10px;
+  border-radius: 10px;
+}
